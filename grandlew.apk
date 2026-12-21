@@ -1,0 +1,28 @@
+DailyQuotes/
+├── .gitignore
+├── settings.gradle.kts
+├── build.gradle.kts
+├── gradle.properties
+├── .github/
+│   └── workflows/
+│       └── build-apk.yml
+└── app/
+    ├── build.gradle.kts
+    └── src/
+        └── main/
+            ├── AndroidManifest.xml
+            ├── res/
+            │   ├── drawable/
+            │   │   └── ic_launcher.xml
+            │   ├── values/
+            │   │   ├── strings.xml
+            │   │   └── themes.xml
+            │   └── values-night/
+            │       └── themes.xml
+            └── java/
+                └── com/
+                    └── example/
+                        └── dailyquotes/
+                            ├── QuoteData.kt
+                            ├── QuotesApp.kt
+                            └── MainActivity.kt
