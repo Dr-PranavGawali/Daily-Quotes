@@ -89,7 +89,7 @@ fun QuotesApp() {
     var selectedCategory by remember { mutableStateOf("All") }
     var searchQuery by remember { mutableStateOf("") }
     var favoriteIds by remember { mutableStateOf(FavoritesStore.load(context)) }
-    var customBgIndex by remember { mutableStateOf>(emptyMap()) }
+    var customBgIndex by remember { mutableStateOf(emptyMap<Int, Int>()) }
 
     val toggleFavorite: (Int) -> Unit = { id ->
         val updated = if (id in favoriteIds) favoriteIds - id else favoriteIds + id
